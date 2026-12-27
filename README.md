@@ -1,4 +1,4 @@
-# Hi, I'm Noyon Moududi 👋
+# Hi, I'm Nure Ala Moududi 👋
 
 **Software Engineer | Backend Developer**
 
