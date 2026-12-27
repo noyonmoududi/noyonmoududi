@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Noyon Moududi 👋
 
-<!--
-**noyonmoududi/noyonmoududi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Backend Developer**
 
-Here are some ideas to get you started:
+I'm a software engineer with 7+ years of experience building scalable backend applications and APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- **Languages:** C#, JavaScript, TypeScript
+- **Backend:** .NET, Node.js, NestJS
+- **Databases:** PostgreSQL, MongoDB, MySQL
+- **Cloud & DevOps:** Azure, AWS, Docker, CI/CD
+- **Architecture:** REST APIs, Microservices, Clean Architecture
+
+### Currently Exploring
+- AI Engineering & AI Agents
+- MCP & Agentic Workflows
+- LLM Integration
+
+### Connect
+- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+
+*Building reliable software and continuously learning what's next.*
